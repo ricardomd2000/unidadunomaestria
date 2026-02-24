@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación Epidemiología SST</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon para evitar Error 404 -->
+    <link rel="icon" href="favicon.ico">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="background-mesh">
+        <div class="mesh-blob blob-1"></div>
+        <div class="mesh-blob blob-2"></div>
+    </div>
+
+    <div class="app-container">
+
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-container">
+                    <i data-lucide="microscope" class="header-icon"></i>
+                    <div>
+                        <h1 class="main-title">Módulo Epidemiología</h1>
+                        <p class="subtitle">Maestría en Seguridad y Salud en el Trabajo</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="steps-indicator" id="steps-indicator">
+                <!-- Steps will be injected here by JS -->
+            </div>
+        </header>
+
+        <main class="main-content" id="app-view">
+            <!-- Dynamic Content Injected Here by App.js -->
+        </main>
+
+        <footer class="footer">
+            <div class="footer-actions" id="footer-actions">
+                <button class="btn btn-secondary" id="btn-back" style="display: none;">
+                    <i data-lucide="arrow-left"></i> Atrás
+                </button>
+                <button class="btn btn-primary" id="btn-next">
+                    Siguiente <i data-lucide="arrow-right"></i>
+                </button>
+            </div>
+            <p class="footer-note">Simulador Interactivo de Casos Prácticos &copy; 2026</p>
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="/app.js"></script>
+</body>
+
+</html>
